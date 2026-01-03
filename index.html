@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eduardo.dev | Full Stack</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            neonBlue: '#3b82f6',
+            neonPurple: '#a855f7',
+          }
+        }
+      }
+    }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    
+    /* Efeito de Vidro */
+    .glass { 
+      background: rgba(255, 255, 255, 0.7); 
+      backdrop-filter: blur(10px); 
+    }
+    .dark .glass { 
+      background: rgba(15, 23, 42, 0.8); 
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Fundo Escuro com Degradê Suave */
+    .dark body {
+      background-color: #020617;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.1) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.1) 0px, transparent 50%);
+    }
+
+    .modal-active { overflow: hidden; }
+  </style>
+</head>
+
+<body class="bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-500">
+
+<nav class="fixed top-0 w-full z-40 border-b border-slate-200 dark:border-slate-800 glass transition-all">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <span class="text-2xl font-extrabold tracking-tighter uppercase">
+        EDUARDO<span class="text-neonBlue">.DEV</span>
+    </span>
+    <div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+        <a href="#sobre" class="hover:text-neonBlue transition">Sobre</a>
+        <a href="#habilidades" class="hover:text-neonBlue transition">Habilidades</a>
+        <a href="#projetos" class="hover:text-neonBlue transition">Projetos</a>
+        <a href="#contato" class="hover:text-neonBlue transition">Contato</a>
+    </div>
+    <button id="toggle-theme" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 transition active:scale-90">
+        <span id="theme-icon">🌙</span>
+    </button>
+  </div>
+</nav>
+
+<section class="pt-48 pb-20 px-6 text-center relative overflow-hidden">
+    <div class="max-w-4xl mx-auto relative z-10">
+        <div class="mb-8 inline-block p-1 rounded-full bg-gradient-to-tr from-neonBlue to-neonPurple">
+            <img src="image.png" class="w-32 h-32 rounded-full border-4 border-white dark:border-slate-900 object-cover">
+        </div>
+        <h1 class="text-5xl md:text-7xl font-800 mb-6 tracking-tight leading-tight">
+            Desenvolvedor <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-neonBlue to-neonPurple">Full Stack</span>
+        </h1>
+        <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-10">
+            Criando soluções digitais modernas, focadas em performance e experiência do usuário.
+        </p>
+        <div class="flex gap-4 justify-center">
+            <a href="#projetos" class="px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl font-bold hover:scale-105 transition shadow-xl">Meus Projetos</a>
+            <a href="https://github.com/TechEduardo" target="_blank" class="px-8 py-4 border-2 border-slate-200 dark:border-slate-700 rounded-2xl font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition">GitHub</a>
+        </div>
+    </div>
+</section>
+
+<section id="sobre" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto p-8 md:p-12 rounded-3xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <h2 class="text-3xl font-bold mb-6 text-neonBlue">Sobre Mim</h2>
+        <div class="space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed text-lg">
+            <p>Olá! Sou o <strong>Eduardo Augusto Rodrigues</strong>. Transformo linhas de código em experiências incríveis.</p>
+            <p>Com foco no ecossistema JavaScript, desenvolvo desde APIs robustas no Back-end até interfaces ultra-velozes no Front-end, sempre priorizando a qualidade e o design.</p>
+        </div>
+    </div>
+</section>
+
+<section id="habilidades" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-center text-3xl font-bold mb-16 italic uppercase tracking-widest">Minhas Habilidades</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            
+            <div class="group p-8 rounded-[2rem] border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-all duration-300 hover:-translate-y-2 hover:border-neonBlue hover:shadow-[0_0_20px_rgba(59,130,246,0.2)] text-center">
+                <span class="text-5xl block mb-4 transition-transform duration-300 group-hover:scale-110">⚛️</span>
+                <span class="font-bold text-slate-700 dark:text-slate-200 group-hover:text-neonBlue transition-colors">React.js</span>
+            </div>
+
+            <div class="group p-8 rounded-[2rem] border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-all duration-300 hover:-translate-y-2 hover:border-neonPurple hover:shadow-[0_0_20px_rgba(168,85,247,0.2)] text-center">
+                <span class="text-5xl block mb-4 transition-transform duration-300 group-hover:scale-110">📦</span>
+                <span class="font-bold text-slate-700 dark:text-slate-200 group-hover:text-neonPurple transition-colors">Node.js</span>
+            </div>
+
+            <div class="group p-8 rounded-[2rem] border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-all duration-300 hover:-translate-y-2 hover:border-neonBlue hover:shadow-[0_0_20px_rgba(59,130,246,0.2)] text-center">
+                <span class="text-5xl block mb-4 transition-transform duration-300 group-hover:scale-110">🎨</span>
+                <span class="font-bold text-slate-700 dark:text-slate-200 group-hover:text-neonBlue transition-colors">Tailwind CSS</span>
+            </div>
+
+            <div class="group p-8 rounded-[2rem] border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-all duration-300 hover:-translate-y-2 hover:border-neonPurple hover:shadow-[0_0_20px_rgba(168,85,247,0.2)] text-center">
+                <span class="text-5xl block mb-4 transition-transform duration-300 group-hover:scale-110">💾</span>
+                <span class="font-bold text-slate-700 dark:text-slate-200 group-hover:text-neonPurple transition-colors">Databases</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="projetos" class="py-24 px-6 bg-slate-50/50 dark:bg-slate-900/20">
+  <div class="max-w-7xl mx-auto">
+    <div class="mb-12">
+        <h2 class="text-4xl font-extrabold mb-2">Projetos</h2>
+        <div class="h-1 w-20 bg-neonBlue rounded"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="grid-projetos">
+        </div>
+  </div>
+</section>
+
+<section id="contato" class="py-24 px-6">
+    <div class="max-w-xl mx-auto bg-white dark:bg-slate-900 p-8 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl">
+        <h2 class="text-3xl font-bold mb-8 text-center">Me mande um Oi!</h2>
+        <form id="contactForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Nome" required class="w-full px-5 py-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:border-neonBlue transition">
+            <input type="email" id="email" placeholder="E-mail" required class="w-full px-5 py-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:border-neonBlue transition">
+            <textarea id="message" placeholder="Sua ideia ou mensagem..." rows="4" required class="w-full px-5 py-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 outline-none focus:border-neonBlue transition"></textarea>
+            <button type="submit" class="w-full py-5 bg-neonBlue text-white font-bold rounded-xl hover:brightness-110 transition shadow-lg shadow-neonBlue/20">
+                Enviar para o WhatsApp
+            </button>
+        </form>
+    </div>
+</section>
+
+<footer class="py-12 text-center text-slate-500 text-sm italic">
+    &copy; 2025 Eduardo Augusto Rodrigues - Eduardo.dev
+</footer>
+
+<div id="project-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="absolute inset-0 bg-slate-950/80 backdrop-blur-md" onclick="closeModal()"></div>
+    <div class="relative w-full max-w-4xl bg-white dark:bg-slate-900 rounded-3xl overflow-hidden shadow-2xl transition-all scale-95 opacity-0" id="modal-content">
+        <button onclick="closeModal()" class="absolute top-6 right-6 text-2xl z-10">✕</button>
+        <div id="modal-body"></div>
+    </div>
+</div>
+
+<script>
+    // Projetos Data
+    const projetos = [
+        { id: 1, titulo: "E-commerce Premium", subtitulo: "Loja Virtual", img: "https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=800", desc: "Aplicação completa com carrinho de compras, integração com Stripe e painel de pedidos.", techs: ["Next.js", "Prisma", "Tailwind"] },
+        { id: 2, titulo: "Gestão Financeira", subtitulo: "SaaS", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800", desc: "Controle de fluxo de caixa com gráficos interativos e exportação de relatórios PDF.", techs: ["React", "Node.js", "Chart.js"] },
+        { id: 3, titulo: "Social Network", subtitulo: "Comunidade", img: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800", desc: "Rede social com chat em tempo real, sistema de amizades e posts dinâmicos.", techs: ["Firebase", "React", "MaterialUI"] },
+        { id: 4, titulo: "Task Manager", subtitulo: "Produtividade", img: "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?q=80&w=800", desc: "Gerenciador de tarefas Kanban com notificações e organização por tags.", techs: ["Vue.js", "Supabase", "Tailwind"] },
+        { id: 5, titulo: "Rastreio de Cargas", subtitulo: "Logística", img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800", desc: "Sistema de monitoramento de rotas e status de entrega em tempo real.", techs: ["Node.js", "Google Maps API"] },
+        { id: 6, titulo: "Portal de Cursos", subtitulo: "EdTech", img: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=800", desc: "Plataforma de ensino a distância com videoaulas e área de membros.", techs: ["Next.js", "MongoDB", "AWS"] }
+    ];
+
+    // Carregar Projetos
+    const grid = document.getElementById('grid-projetos');
+    projetos.forEach(p => {
+        grid.innerHTML += `
+            <div class="group relative h-[400px] rounded-[2rem] overflow-hidden cursor-pointer shadow-md bg-slate-200 dark:bg-slate-800" onclick="openModal(${p.id})">
+                <img src="${p.img}" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/20 to-transparent p-8 flex flex-col justify-end">
+                    <span class="text-neonBlue text-sm font-bold uppercase tracking-widest mb-1">${p.subtitulo}</span>
+                    <h3 class="text-white text-2xl font-bold">${p.titulo}</h3>
+                    <div class="mt-4 flex gap-2">
+                         <span class="text-[10px] text-white/70 border border-white/20 px-2 py-1 rounded-full">Ver mais →</span>
+                    </div>
+                </div>
+            </div>`;
+    });
+
+    // Modal
+    function openModal(id) {
+        const p = projetos.find(proj => proj.id === id);
+        const modal = document.getElementById('project-modal');
+        const content = document.getElementById('modal-content');
+        document.getElementById('modal-body').innerHTML = `
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 h-64 md:h-[500px]"><img src="${p.img}" class="w-full h-full object-cover"></div>
+                <div class="md:w-1/2 p-8 md:p-12">
+                    <h2 class="text-3xl font-bold dark:text-white mb-4">${p.titulo}</h2>
+                    <p class="text-slate-500 dark:text-slate-400 mb-8 leading-relaxed">${p.desc}</p>
+                    <div class="flex flex-wrap gap-2 mb-10">${p.techs.map(t => `<span class="px-4 py-2 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-bold text-neonBlue">${t}</span>`).join('')}</div>
+                    <a href="https://github.com/TechEduardo" target="_blank" class="block w-full text-center py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl font-bold hover:scale-[1.02] transition">Ver no GitHub</a>
+                </div>
+            </div>`;
+        modal.classList.remove('hidden');
+        document.body.classList.add('modal-active');
+        setTimeout(() => content.classList.replace('opacity-0', 'opacity-100'), 10);
+    }
+
+    function closeModal() {
+        document.getElementById('project-modal').classList.add('hidden');
+        document.body.classList.remove('modal-active');
+    }
+
+    // Toggle Tema Corrigido
+    const themeBtn = document.getElementById('toggle-theme');
+    const themeIcon = document.getElementById('theme-icon');
+
+    themeBtn.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        themeIcon.textContent = isDark ? '☀️' : '🌙';
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+    // Carregar tema salvo
+    if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+        themeIcon.textContent = '☀️';
+    }
+
+    // WhatsApp Form
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const n = document.getElementById('name').value;
+        const e_ = document.getElementById('email').value;
+        const m = document.getElementById('message').value;
+        const phone = "556186443341";
+        const text = `*Olá Eduardo! Contato via Portfólio*\n\n*Nome:* ${n}\n*E-mail:* ${e_}\n*Mensagem:* ${m}`;
+        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
+    });
+</script>
+
+</body>
+</html>
